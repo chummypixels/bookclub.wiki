@@ -1,0 +1,1 @@
+We would be using email and Google login
